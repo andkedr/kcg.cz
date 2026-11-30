@@ -1,0 +1,125 @@
+:root {
+  --paper: #f3efe6;
+  --ink: #1b1914;
+  --muted: #6d675c;
+  --line: #d9d0c2;
+  --garnet: #7c2f2a;
+  --garnet-soft: rgba(124, 47, 42, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 700px at 100% -10%, var(--garnet-soft), transparent 55%),
+    linear-gradient(180deg, #f7f4ee 0%, var(--paper) 40%, #ebe4d8 100%);
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  font-weight: 300;
+}
+
+.frame {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 7vw 32px;
+}
+
+.top,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.domain {
+  color: var(--ink);
+}
+
+.status {
+  color: var(--garnet);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 760px;
+  padding: 48px 0 64px;
+}
+
+.mark {
+  margin: 0 0 18px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(92px, 18vw, 188px);
+  font-weight: 500;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h1::before {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 2px;
+  margin-bottom: 22px;
+  background: var(--garnet);
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.lead-en {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+footer {
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+
+.rule {
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+@media (max-width: 640px) {
+  .frame {
+    padding: 22px 22px 24px;
+  }
+
+  .lead {
+    font-size: 16px;
+  }
+}
